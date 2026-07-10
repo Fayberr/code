@@ -854,6 +854,7 @@ pub(crate) async fn upsert_content_entry_from_parts(
         server_requirement: input.server_requirement,
         client_requirement: input.client_requirement,
         enabled: input.enabled,
+        update_excluded: false,
         added_at: now,
         modified_at: now,
     };
